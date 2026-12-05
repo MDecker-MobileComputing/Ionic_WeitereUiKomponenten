@@ -8,8 +8,8 @@ import { Component } from '@angular/core';
 export class AppComponent {
 
   protected readonly appPages = [    
-    { title: 'Seite 1', url: '/seite1', icon: 'home'   },
-    { title: 'Seite 2', url: '/seite2', icon: 'toggle' },
-    { title: 'Seite 3', url: '/seite3', icon: 'wifi'   },
+    { title: 'Seite 1: Kärtchen'    , url: '/seite1', icon: 'images' },
+    { title: 'Seite 2: Kippschalter', url: '/seite2', icon: 'toggle' },
+    { title: 'Seite 3: ComboBox'    , url: '/seite3', icon: 'wifi'   },
   ];
 }
