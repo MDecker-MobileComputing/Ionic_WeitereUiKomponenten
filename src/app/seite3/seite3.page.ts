@@ -1,7 +1,6 @@
 import { Component } from '@angular/core';
 import { AlertController } from '@ionic/angular';
 
-
 /**
  * Seite zur Demonstration Verwendung von UI-Komponente `ion-select`.
  *
@@ -15,12 +14,12 @@ import { AlertController } from '@ionic/angular';
  *  Im schmäleren 2,4-GHz-Band dürfen die Kanäle 20 oder 40 MHz breit sein."
  * (Quelle: computerweekly.com)
  */
-@Component({
+@Component( {
   selector: 'app-seite3',
   templateUrl: './seite3.page.html',
   styleUrls: ['./seite3.page.scss'],
   standalone: false
-})
+} )
 export class Seite3Page {
 
   /** Variable ist mit Two-Way-Binding an `ion-select` gebunden, für Auswahl Frequenzbereich. */
@@ -36,7 +35,7 @@ export class Seite3Page {
   /**
    * Constructor für *Dependency Injection*.
    */
-  constructor(private alertCtrl: AlertController) {}
+  constructor( private alertCtrl: AlertController ) {}
 
 
   /**
@@ -48,7 +47,7 @@ export class Seite3Page {
     let faktorStreams     = 0;
     let grunddatenrate    = 0;
 
-    switch (this.kanalbreite) {
+    switch ( this.kanalbreite ) {
 
         case "breite_20" : faktorKanalbreite = 1; break;
         case "breite_40" : faktorKanalbreite = 2; break;
@@ -56,17 +55,17 @@ export class Seite3Page {
         case "breite_160": faktorKanalbreite = 8; break;
 
         default:
-          this.zeigeDialog("Interner Fehler", `Unerwarteter Code "${this.kanalbreite}" für Kanalbreite.`);
+          this.zeigeDialog( "Interner Fehler", `Unerwarteter Code "${this.kanalbreite}" für Kanalbreite.` );
           return;
     }
 
-    switch (this.frequenzband) {
+    switch ( this.frequenzband ) {
 
         case "band_24": grunddatenrate = 144;
-                        if (faktorKanalbreite > 2) {
+                        if ( faktorKanalbreite > 2 ) {
 
-                            this.zeigeDialog("Ungültige Eingabe",
-                                             "Kanalbreiten größer 40 MHz sind nur im 5 GHz-Band möglich.");
+                            this.zeigeDialog( "Ungültige Eingabe",
+                                             "Kanalbreiten größer 40 MHz sind nur im 5 GHz-Band möglich." );
                             return;
                         }
                         break;
@@ -74,11 +73,11 @@ export class Seite3Page {
         case "band_5" : grunddatenrate = 150; break;
 
         default:
-            this.zeigeDialog("Interner Fehler", `Unerwarteter Code "${this.frequenzband}" für Frequenzband.`);
+            this.zeigeDialog( "Interner Fehler", `Unerwarteter Code "${this.frequenzband}" für Frequenzband.` );
             return;
     }
 
-    switch (this.anzahlStreams) {
+    switch ( this.anzahlStreams ) {
 
       case "streams_1": faktorStreams = 1; break;
       case "streams_2": faktorStreams = 2; break;
@@ -90,7 +89,7 @@ export class Seite3Page {
       case "streams_8": faktorStreams = 8; break;
 
       default:
-        this.zeigeDialog("Interner Fehler", `Unerwarteter Code "${this.anzahlStreams}" für Anzahl Streams.`);
+        this.zeigeDialog( "Interner Fehler", `Unerwarteter Code "${this.anzahlStreams}" für Anzahl Streams.` );
         return;
     }
 
@@ -98,7 +97,7 @@ export class Seite3Page {
     // Eigentliche Berechnung
     const datenrate = grunddatenrate * faktorKanalbreite * faktorStreams;
 
-    this.zeigeDialog("Ergebnis", `Maximale Datenrate (Brutto): ${datenrate} MBits/s`);
+    this.zeigeDialog( "Ergebnis", `Maximale Datenrate (Brutto): ${datenrate} MBits/s` );
   }
 
 
@@ -109,14 +108,14 @@ export class Seite3Page {
    *
    * @param nachricht  Eigentlich Nachricht des Dialogs.
    */
-  private async zeigeDialog(titel: string, nachricht: string) {
+  private async zeigeDialog( titel: string, nachricht: string ) {
 
     const meinAlert =
-          await this.alertCtrl.create({
+          await this.alertCtrl.create( {
               header  : titel,
               message : nachricht,
               buttons : [ "Ok" ]
-          });
+          } );
 
     await meinAlert.present();
   }

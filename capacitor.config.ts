@@ -2,7 +2,7 @@ import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
   appId: 'de.mide.ionic.uikomponenten',
-  appName: 'WeitereUiElemente',
+  appName: 'UI-Komponenten',
   webDir: 'www'
 };
 

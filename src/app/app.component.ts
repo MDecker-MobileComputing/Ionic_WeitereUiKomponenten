@@ -1,5 +1,4 @@
 import { Component } from '@angular/core';
-
 @Component({
   selector: 'app-root',
   templateUrl: 'app.component.html',
@@ -8,20 +7,9 @@ import { Component } from '@angular/core';
 })
 export class AppComponent {
 
-  /** Array enthält für jeden Menü-Eintrag ein Objekt mit den keys `titel` und `ziel`. */
-  public menueEintraegeArray = [
-    {
-      titel: "Kärtchen",
-      ziel: "/home"
-    },
-    {
-      titel: "RGB-Farbwahl binär",
-      ziel: "/seite2"
-    },
-    {
-      titel: "Datenrate Wi-Fi 6",
-      ziel: "/seite3"
-    }
+  protected readonly appPages = [    
+    { title: 'Seite 1', url: '/seite1', icon: 'home'   },
+    { title: 'Seite 2', url: '/seite2', icon: 'toggle' },
+    { title: 'Seite 3', url: '/seite3', icon: 'wifi'   },
   ];
-
 }
