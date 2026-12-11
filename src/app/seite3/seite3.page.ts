@@ -41,11 +41,13 @@ export class Seite3Page {
   /**
    * Event-Handler für Button zur Durchführung der Berechnung.
    */
+
   public onBerechnenButton() {
+
+    let grunddatenrate    = 0;
 
     let faktorKanalbreite = 0;
     let faktorStreams     = 0;
-    let grunddatenrate    = 0;
 
     switch ( this.kanalbreite ) {
 
@@ -65,7 +67,7 @@ export class Seite3Page {
                         if ( faktorKanalbreite > 2 ) {
 
                             this.zeigeDialog( "Ungültige Eingabe",
-                                             "Kanalbreiten größer 40 MHz sind nur im 5 GHz-Band möglich." );
+                                              "Kanalbreiten größer 40 MHz sind nur im 5 GHz-Band möglich." );
                             return;
                         }
                         break;
