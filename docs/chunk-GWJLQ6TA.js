@@ -252,5 +252,5 @@ var Seite2PageModule = _Seite2PageModule;
 export {
   Seite2PageModule
 };
-//# debugId=6a925ad5-2392-5b67-98fc-1922fca1aa09
-//# sourceMappingURL=chunk-TVQLL4VU.js.map
+//# debugId=5ef26e38-d22c-5344-b36a-67a0ee9857a3
+//# sourceMappingURL=chunk-GWJLQ6TA.js.map

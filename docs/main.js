@@ -159,7 +159,7 @@ var routes = [
   },
   {
     path: "seite2",
-    loadChildren: () => import("./chunk-TVQLL4VU.js").then((m) => m.Seite2PageModule)
+    loadChildren: () => import("./chunk-GWJLQ6TA.js").then((m) => m.Seite2PageModule)
   },
   {
     path: "seite3",
