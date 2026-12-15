@@ -52,9 +52,9 @@ export class Seite2Page {
 
     let farbcode = "#";
 
-    if (this.rotAn  ) { farbcode += "FF"; } else { farbcode += "00"; }
-    if (this.gruenAn) { farbcode += "FF"; } else { farbcode += "00"; }
-    if (this.blauAn ) { farbcode += "FF"; } else { farbcode += "00"; }
+    if ( this.rotAn   ) { farbcode += "FF"; } else { farbcode += "00"; }
+    if ( this.gruenAn ) { farbcode += "FF"; } else { farbcode += "00"; }
+    if ( this.blauAn  ) { farbcode += "FF"; } else { farbcode += "00"; }
 
     this.farbeHexCode = farbcode;
   }
